@@ -1,0 +1,589 @@
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #f8f4ed;
+    color: #30251f;
+    font-family: 'DM Sans', sans-serif;
+}
+
+header {
+    min-height: 90px;
+    padding: 24px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.logo {
+    font-size: 20px;
+    letter-spacing: 2px;
+    white-space: nowrap;
+}
+
+.logo span {
+    color: #ad8250;
+}
+
+nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+nav a {
+    color: #59473b;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #ad8250;
+}
+
+.hero {
+    min-height: 400px;
+    padding: 65px 7% 85px;
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    justify-items: center;
+    gap: 60px;
+}
+
+.subtitle {
+    color: #ad8250;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(36px, 4vw, 58px);
+    line-height: 1.2;
+    font-weight: 500;
+    margin-bottom: 24px;
+}
+
+.description {
+    max-width: 480px;
+    color: #78685d;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 34px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 17px 27px;
+    background: #76543b;
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+    border-radius: 3px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #a17b50;
+    transform: translateY(-3px);
+}
+
+.hero-image {
+    height: 450px;
+    overflow: hidden;
+    border-radius: 180px 180px 4px 4px;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about {
+    text-align: center;
+    padding: 75px 7%;
+    background: #efe5d8;
+}
+
+.about > p:first-child {
+    color: #a17b50;
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.about h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(27px, 3vw, 39px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.about > p:last-child {
+    max-width: 650px;
+    margin: auto;
+    color: #78685d;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+footer {
+    padding: 25px;
+    text-align: center;
+    font-size: 12px;
+    color: #78685d;
+}
+
+@media (max-width: 760px) {
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 18px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        padding-top: 35px;
+        gap: 35px;
+    }
+
+    .hero-image {
+        height: 380px;
+    }
+}
+
+
+/* HALAMAN RAGAM ADAT */
+
+.adat-hero {
+    padding: 75px 7% 65px;
+    text-align: center;
+    background: #efe5d8;
+}
+
+.adat-hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 500;
+    margin-bottom: 20px;
+}
+
+.adat-hero > p:last-child {
+    max-width: 620px;
+    margin: auto;
+    color: #78685d;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.adat-container {
+    padding: 65px 7% 80px;
+}
+
+.adat-heading {
+    margin-bottom: 30px;
+}
+
+.adat-heading h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 500;
+}
+
+.adat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.adat-card {
+    background: #fffdf9;
+    border: 1px solid #e9ded0;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.adat-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 15px 35px #4a342018;
+}
+
+.adat-card img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    display: block;
+}
+
+.adat-info {
+    padding: 25px;
+}
+
+.adat-label {
+    color: #a17b50;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.adat-info h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 27px;
+    font-weight: 500;
+    margin: 12px 0;
+}
+
+.adat-info p {
+    color: #78685d;
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 23px;
+}
+
+.adat-button {
+    display: inline-block;
+    padding: 13px 20px;
+    background: #76543b;
+    color: white;
+    font-size: 13px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+
+.adat-button:hover {
+    background: #a17b50;
+}
+
+.kembali {
+    margin-top: 45px;
+    text-align: center;
+}
+
+.kembali a {
+    color: #76543b;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 650px) {
+    .adat-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .adat-card img {
+        height: 280px;
+    }
+
+    .adat-info h3 {
+        font-size: 24px;
+    }
+}
+
+
+/* HALAMAN DETAIL PENGANTIN */
+
+.detail-hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 65px;
+    padding: 60px 7% 75px;
+}
+
+.detail-image {
+    height: 510px;
+    overflow: hidden;
+    border-radius: 180px 180px 4px 4px;
+}
+
+.detail-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.detail-intro h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(38px, 4.5vw, 57px);
+    line-height: 1.2;
+    font-weight: 500;
+    margin-bottom: 25px;
+}
+
+.detail-intro > p:not(.subtitle) {
+    color: #78685d;
+    font-size: 15px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.detail-content {
+    padding: 65px 7% 85px;
+    background: #fffdf9;
+}
+
+.detail-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 45px;
+}
+
+.detail-heading h2,
+.filosofi h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(28px, 3vw, 40px);
+    font-weight: 500;
+    margin-bottom: 18px;
+}
+
+.detail-heading > p:last-child,
+.filosofi > p:last-child {
+    color: #78685d;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.detail-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+}
+
+.detail-card {
+    padding: 32px;
+    border: 1px solid #e9ded0;
+    background: #f8f4ed;
+}
+
+.detail-number {
+    color: #ad8250;
+    font-family: 'Playfair Display', serif;
+    font-size: 35px;
+    margin-bottom: 20px;
+}
+
+.detail-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    font-weight: 500;
+    margin-bottom: 15px;
+}
+
+.detail-card p {
+    color: #78685d;
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.filosofi {
+    margin-top: 65px;
+    padding: 45px;
+    text-align: center;
+    background: #efe5d8;
+}
+
+.filosofi > p:last-child {
+    max-width: 680px;
+    margin: auto;
+}
+
+.detail-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 45px;
+}
+
+.detail-link {
+    color: #76543b;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+@media (max-width: 760px) {
+    .detail-hero {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding-top: 35px;
+    }
+
+    .detail-image {
+        height: 390px;
+    }
+
+    .detail-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .detail-card {
+        padding: 25px;
+    }
+
+    .filosofi {
+        padding: 30px 22px;
+    }
+}
+
+
+/* Frame gambar di dalam card */
+.detail-card img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+    object-position: center 15%;
+    display: block;
+    margin-top: 20px;
+    border-radius: 12px;
+    border: 1px solid #e5d5bd;
+}
+
+/* Supaya card terlihat lebih rapi */
+.detail-card {
+    overflow: hidden;
+    border-radius: 18px;
+}
+
+/* Tampilan Video */
+.hero-video {
+    margin-top: 25px;
+    width: 100%;
+    max-width: 450px;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.hero-video video {
+    width: 100%;
+    display: block;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+/* untuk darkmode */
+.theme-toggle {
+    position: fixed;
+    top: 20px;
+    right: 20px;
+
+    width: 50px;
+    height: 50px;
+
+    border: none;
+    border-radius: 50%;
+
+    background: rgba(172, 120, 76, 0.9);
+    color: white;
+
+    cursor: pointer;
+
+    font-size: 20px;
+
+    box-shadow: 0 4px 15px rgba(0,0,0,0.3);
+
+    transition: all 0.3s ease;
+}
+
+.theme-toggle:hover {
+    transform: scale(1.1);
+    background: #c9935b;
+}
+.dark-mode {
+    background: #121212;
+    color: #f5f5f5;
+}
+
+.dark-mode header,
+.dark-mode nav,
+.dark-mode section {
+    background: #121212;
+}
+
+.dark-mode .hero {
+    background: #1a1a1a;
+}
+
+.dark-mode .btn {
+    background: #c9935b;
+}
+
+.dark-mode p {
+    color: #ddd;
+}
+
+.dark-mode a {
+    color: #fff;
+}
+
+.btn-event{
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+    background: #b8865b;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-event:hover{
+    background: #966a45;
+}
+
+.event-detail{
+    max-width: 900px;
+    margin: 50px auto;
+    padding: 20px;
+}
+
+.event-banner{
+    width: 100%;
+    border-radius: 10px;
+}
+
+.btn-berita,
+.btn-daftar{
+    display: inline-block;
+    padding: 12px 25px;
+    text-decoration: none;
+    color: white;
+    border-radius: 6px;
+    margin-top: 10px;
+}
+
+.btn-berita{
+    background: #6c63ff;
+}
+
+.btn-daftar{
+    background: #c48b5d;
+}
+
+.btn-berita:hover{
+    background: #5548e8;
+}
+
+.btn-daftar:hover{
+    background: #a86f42;
+}
